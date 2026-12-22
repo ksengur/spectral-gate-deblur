@@ -1,7 +1,7 @@
 # Spectral Failure Modes and Consistency Gating for Non-Blind Deblurring Under Kernel Shift
 
 Code for the paper *Spectral Failure Modes and Consistency Gating for Non-Blind Deblurring Under Kernel Shift*
-by Abdulkadir Sengur, Massimo Salvi, Yan Tian and Rajendra Acharya (submitted to IEEE Transactions on Image
+by Abdulkadir Sengur, Yagmur Olmez, Massimo Salvi, Yan Tian, Hao Lu and Rajendra Acharya (submitted to IEEE Transactions on Image
 Processing).
 
 The repository contains the factorial study of kernel-injection routes in an unrolled half-quadratic-splitting
@@ -91,7 +91,7 @@ and are not included.
 ```bibtex
 @article{spectralgate2026,
   title   = {Spectral Failure Modes and Consistency Gating for Non-Blind Deblurring Under Kernel Shift},
-  author  = {Sengur, Abdulkadir and Salvi, Massimo and Tian, Yan and Acharya, Rajendra},
+  author  = {Sengur, Abdulkadir and Olmez, Yagmur and Salvi, Massimo and Tian, Yan and Lu, Hao and Acharya, Rajendra},
   journal = {IEEE Transactions on Image Processing},
   note    = {submitted},
   year    = {2026}
